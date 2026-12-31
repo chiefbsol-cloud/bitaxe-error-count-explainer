@@ -1,30 +1,36 @@
-# Why Chasing the Error Count is a False Prophet
+# Why Chasing the Error Count is a False Prophet 🌡️
 
-A technical explainer covering error count, operating margin, and why temperature matters more than most of the Bitaxe community acknowledges.
+An explainer for Bitaxe owners on what the hash error count tells you, what it does not, and why temperature matters more than much of the community acknowledges.
 
-## What this covers
+📄 **Read it: [bitaxe_error_count_explained.pdf](./bitaxe_error_count_explained.pdf)** (8 pages, April 2026)
 
-- The frequency / voltage / temperature triangle and why these variables are interdependent
-- What error count actually measures — and what it does not
-- Why chasing 0% errors can be counterproductive
-- The Arrhenius principle and why VR temperature matters independently of error count
-- Real benchmark data from a sovereign home mining stack
-- When error count is worth watching — and when to ignore it
+## The short version
 
-## Prerequisites
+- **Error count is a margin signal.** It shows how close your settings are to the chip's limit.
+- **It is not a performance figure.** Your pool never sees these errors. The share of rejected shares is what counts there.
+- **Chasing zero can cost you.** Raising the voltage to remove errors adds heat and power for something your pool cannot see.
+- **Temperature matters in its own right.** Running the voltage regulator hot can shorten the life of the parts around it.
 
-This document builds on the technical foundation in [How Bitcoin Mining Actually Works](https://github.com/chiefbsol-cloud/bitcoin-mining-explainer) — covering block templates, nonces, SHA-256, and the complete mining story. Read that first.
+## What it covers
 
-## The Document
+- How frequency, voltage and temperature affect each other
+- What causes hash errors inside the chip
+- Why voltage regulator temperature matters even when the error count looks fine
+- When to watch the error count, when to ignore it, and what to do at each level
+- Real readings from my own Bitaxe Gamma 601
 
-📄 [bitaxe_error_count_explained.pdf](./bitaxe_error_count_explained.pdf)
+The addendum of 12 April 2026 tightens the target to **below 0.1%**, following a comment from an ESP-Miner contributor. It also explains why some chips will never get there.
+
+## Read this first
+
+It builds on [How Bitcoin Mining Actually Works](https://github.com/chiefbsol-cloud/bitcoin-mining-explainer), which covers block templates, nonces and SHA-256.
+
+## Related
+
+- [BM1370 PLL Tuning Spreadsheet](https://github.com/chiefbsol-cloud/bitaxe-pll-tuning): choosing a frequency the chip can really produce
 
 ## About
 
-Written by [@chiefb_sol](https://x.com/chiefb_sol) based on empirical research and live benchmarking from a sovereign home mining stack running a Bitaxe Gamma 601, NerdQaxe++, Bitcoin Knots node, and local Public Pool on a Raspberry Pi 5.
+Written by [@chiefb_sol on X](https://x.com/chiefb_sol) from research and live testing at home. At the time, that was a Bitaxe Gamma 601 and a NerdQaxe++ on a local Public Pool, with a Bitcoin Knots node on a Raspberry Pi 5.
 
-This represents my personal interpretation. I am not an ASIC engineer. Corrections and discussion welcome.
-
----
-
-*April 2026*
+This is my own interpretation. I am not an ASIC engineer. Corrections and discussion are welcome.
