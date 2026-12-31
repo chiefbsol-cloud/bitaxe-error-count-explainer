@@ -2,7 +2,7 @@
 
 An explainer for Bitaxe owners on what the hash error count tells you, what it does not, and why temperature matters more than much of the community acknowledges.
 
-📄 **Read it: [bitaxe_error_count_explained.pdf](./bitaxe_error_count_explained.pdf)** (8 pages, April 2026)
+📄 **Read it: [bitaxe_error_count_explained.pdf](./bitaxe_error_count_explained.pdf)** (8 pages, April 2026, scope note corrected 31 December 2026)
 
 ## The short version
 
